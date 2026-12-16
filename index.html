@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fit Red Iberica</title>
+<meta name="description" content="Fit Red Iberica invierte en gimnasios en toda España, principalmente como socio franquiciado de Fitness Park.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(assets/fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(assets/fonts/inter-latin-600-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:#fff;font-family:Inter,system-ui,sans-serif}
+a{color:#fff;text-decoration:none}a:hover{color:#FFD21F}
+[hidden]{display:none!important}
+.page{min-height:100vh;padding:24px 40px;display:flex;flex-direction:column;gap:24px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+.logo img{display:block;width:192px;height:23px}
+.loc{font-size:14px;color:#b5b5b5}
+.right{display:flex;align-items:center;gap:28px}
+nav{display:flex;gap:28px;font-size:14px}nav a{padding:12px 0}
+.langs{display:flex;align-items:center;gap:2px;font-size:14px;color:#5c5c5c}
+.lg{background:none;border:0;font:inherit;padding:12px 6px;min-width:44px;min-height:44px;cursor:pointer;color:#8c8c8c}
+.lg[aria-pressed="true"]{color:#fff}.lg:hover{color:#FFD21F}
+main{flex-grow:1;display:flex;flex-wrap:wrap;align-items:center;gap:40px 56px}
+.col{flex:1 1 380px;display:flex;flex-direction:column;gap:24px;min-width:0}
+.view{display:flex;flex-direction:column;gap:24px}
+h1{margin:0;font-size:clamp(30px,3.4vw,50px);line-height:1.05;font-weight:500;letter-spacing:-.025em}
+h1.sm{font-size:clamp(28px,2.8vw,42px)}
+.lead{margin:0;max-width:440px;font-size:16px;line-height:1.5;color:#b5b5b5}
+.pill{align-self:flex-start;padding:13px 22px;border:1px solid #fff;border-radius:999px;font-size:14px}
+.pill.soon{border-color:#FFD21F;color:#FFD21F}
+.back{align-self:flex-start;padding:12px 0;font-size:14px;color:#a3a3a3}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#FFD21F}
+.list{display:flex;flex-direction:column;max-width:460px;margin:0;padding:0;list-style:none}
+.list a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;padding:10px 0;border-bottom:1px solid #2a2a2a}
+.list a:hover .cn{color:#FFD21F}
+.cn{font-size:17px}.cr{display:block;font-size:13px;color:#8c8c8c}
+.st{font-size:13px;color:#a3a3a3}.st.open{color:#FFD21F}
+svg#map{flex:1.5 1 420px;min-width:0;max-width:720px;max-height:calc(100vh - 200px);height:auto;font-family:Inter,system-ui,sans-serif}
+.ln{fill:none;stroke:#FFD21F;stroke-width:1.5;stroke-dasharray:1000;animation:draw 9s linear infinite}
+.map-club .ln{display:none}
+.map-club .ln.sel{display:inline;stroke-width:2.5;stroke-dashoffset:540;animation:draw1 1.6s ease-out both}
+.n{animation:9s linear infinite}
+.n0{animation-name:p0}.n1{animation-name:p1}.n2{animation-name:p2}.n3{animation-name:p3}
+.map-club .n{animation:none;opacity:.3}.map-club .n.sel,.map-club .n0{opacity:1}
+.city{cursor:pointer}.city:hover text,.city:focus text{fill:#FFD21F}
+.ring{fill:none;stroke:#FFD21F;transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+@keyframes draw{0%,8%{stroke-dashoffset:1000;opacity:1}38%,92%{stroke-dashoffset:540;opacity:1}100%{stroke-dashoffset:540;opacity:0}}
+@keyframes draw1{from{stroke-dashoffset:1000}to{stroke-dashoffset:540}}
+@keyframes p0{0%,2%{opacity:0}6%,92%{opacity:1}100%{opacity:0}}
+@keyframes p1{0%,20%{opacity:0}24%,92%{opacity:1}100%{opacity:0}}
+@keyframes p2{0%,27%{opacity:0}31%,92%{opacity:1}100%{opacity:0}}
+@keyframes p3{0%,34%{opacity:0}38%,92%{opacity:1}100%{opacity:0}}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.ln,.n,.ring{animation:none!important}.ln{stroke-dasharray:none}}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;padding-top:20px;border-top:1px solid #2a2a2a;font-size:13px;line-height:1.5;color:#a3a3a3}
+footer a{color:#a3a3a3}
+@media (max-width:600px){.page{padding:20px}svg#map{max-height:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<a class="logo" href="#" aria-label="Fit Red Iberica"><img src="assets/logo.png" alt="fit red iberica" width="192" height="23"></a>
+<div class="loc">Madrid, España</div>
+<div class="right">
+<nav><a href="#clubes" data-t="navClubs">Clubes</a><a href="#contacto" data-t="navContact">Contacto</a></nav>
+<div class="langs" role="group" aria-label="Idioma / Language">
+<button type="button" class="lg" data-lang="es" lang="es" aria-pressed="true">ES</button><span aria-hidden="true">|</span><button type="button" class="lg" data-lang="en" lang="en" aria-pressed="false">EN</button>
+</div>
+</div>
+</header>
+<main>
+<div class="col">
+<section class="view" id="v-home">
+<h1 data-t="h1">Invertimos en gimnasios en toda España.</h1>
+<p class="lead" data-t="lead">Una sociedad de inversión que respalda clubes de fitness en España, principalmente como socio franquiciado de Fitness Park.</p>
+<a class="pill" href="mailto:contact@fitrediberica.com" data-t="cta">Contáctanos</a>
+</section>
+<section class="view" id="v-clubs" hidden>
+<h1 class="sm" data-t="clubsTitle">Nuestros clubes</h1>
+<p class="lead" data-t="clubsSub">Siete territorios en exclusiva de Fitness Park en España.</p>
+<ul class="list" id="club-list"></ul>
+</section>
+<section class="view" id="v-club" hidden>
+<a class="back" href="#clubes" data-t="back">← Todos los clubes</a>
+<div class="kicker">Fitness Park</div>
+<h1 id="c-name"></h1>
+<p class="lead" id="c-region"></p>
+<a class="pill" id="c-visit" target="_blank" rel="noopener" data-t="visit">Ver el club en fitnesspark.es</a>
+<span class="pill soon" id="c-soon" data-t="soon">Próximamente</span>
+</section>
+</div>
+<svg id="map" viewBox="0 0 800 640" role="img" aria-labelledby="map-title">
+<title id="map-title">Mapa de España con líneas desde Madrid hacia los siete clubes</title>
+<path d="M96 24h0M112 24h0M128 24h0M144 24h0M88 40h0M104 40h0M120 40h0M136 40h0M152 40h0M168 40h0M184 40h0M200 40h0M216 40h0M232 40h0M248 40h0M264 40h0M280 40h0M296 40h0M312 40h0M328 40h0M344 40h0M360 40h0M376 40h0M64 56h0M80 56h0M96 56h0M112 56h0M128 56h0M144 56h0M160 56h0M176 56h0M192 56h0M208 56h0M224 56h0M240 56h0M256 56h0M272 56h0M288 56h0M304 56h0M320 56h0M336 56h0M352 56h0M368 56h0M384 56h0M400 56h0M416 56h0M432 56h0M448 56h0M464 56h0M480 56h0M40 72h0M56 72h0M72 72h0M88 72h0M104 72h0M120 72h0M136 72h0M152 72h0M168 72h0M184 72h0M200 72h0M216 72h0M232 72h0M248 72h0M264 72h0M280 72h0M296 72h0M312 72h0M328 72h0M344 72h0M360 72h0M376 72h0M392 72h0M408 72h0M424 72h0M440 72h0M456 72h0M472 72h0M488 72h0M504 72h0M32 88h0M48 88h0M64 88h0M80 88h0M96 88h0M112 88h0M128 88h0M144 88h0M160 88h0M176 88h0M192 88h0M208 88h0M224 88h0M240 88h0M256 88h0M272 88h0M288 88h0M304 88h0M320 88h0M336 88h0M352 88h0M368 88h0M384 88h0M400 88h0M416 88h0M432 88h0M448 88h0M464 88h0M480 88h0M496 88h0M512 88h0M528 88h0M544 88h0M608 88h0M624 88h0M40 104h0M56 104h0M72 104h0M88 104h0M104 104h0M120 104h0M136 104h0M152 104h0M168 104h0M184 104h0M200 104h0M216 104h0M232 104h0M248 104h0M264 104h0M280 104h0M296 104h0M312 104h0M328 104h0M344 104h0M360 104h0M376 104h0M392 104h0M408 104h0M424 104h0M440 104h0M456 104h0M472 104h0M488 104h0M504 104h0M520 104h0M536 104h0M552 104h0M568 104h0M584 104h0M600 104h0M616 104h0M632 104h0M648 104h0M664 104h0M48 120h0M64 120h0M80 120h0M96 120h0M112 120h0M128 120h0M144 120h0M160 120h0M176 120h0M192 120h0M208 120h0M224 120h0M240 120h0M256 120h0M272 120h0M288 120h0M304 120h0M320 120h0M336 120h0M352 120h0M368 120h0M384 120h0M400 120h0M416 120h0M432 120h0M448 120h0M464 120h0M480 120h0M496 120h0M512 120h0M528 120h0M544 120h0M560 120h0M576 120h0M592 120h0M608 120h0M624 120h0M640 120h0M656 120h0M672 120h0M688 120h0M704 120h0M720 120h0M56 136h0M72 136h0M88 136h0M104 136h0M120 136h0M136 136h0M152 136h0M168 136h0M184 136h0M200 136h0M216 136h0M232 136h0M248 136h0M264 136h0M280 136h0M296 136h0M312 136h0M328 136h0M344 136h0M360 136h0M376 136h0M392 136h0M408 136h0M424 136h0M440 136h0M456 136h0M472 136h0M488 136h0M504 136h0M520 136h0M536 136h0M552 136h0M568 136h0M584 136h0M600 136h0M616 136h0M632 136h0M648 136h0M664 136h0M680 136h0M696 136h0M712 136h0M728 136h0M744 136h0M760 136h0M48 152h0M64 152h0M80 152h0M96 152h0M112 152h0M128 152h0M144 152h0M160 152h0M176 152h0M192 152h0M208 152h0M224 152h0M240 152h0M256 152h0M272 152h0M288 152h0M304 152h0M320 152h0M336 152h0M352 152h0M368 152h0M384 152h0M400 152h0M416 152h0M432 152h0M448 152h0M464 152h0M480 152h0M496 152h0M512 152h0M528 152h0M544 152h0M560 152h0M576 152h0M592 152h0M608 152h0M624 152h0M640 152h0M656 152h0M672 152h0M688 152h0M704 152h0M720 152h0M736 152h0M752 152h0M56 168h0M72 168h0M88 168h0M104 168h0M120 168h0M136 168h0M152 168h0M168 168h0M184 168h0M200 168h0M216 168h0M232 168h0M248 168h0M264 168h0M280 168h0M296 168h0M312 168h0M328 168h0M344 168h0M360 168h0M376 168h0M392 168h0M408 168h0M424 168h0M440 168h0M456 168h0M472 168h0M488 168h0M504 168h0M520 168h0M536 168h0M552 168h0M568 168h0M584 168h0M600 168h0M616 168h0M632 168h0M648 168h0M664 168h0M680 168h0M696 168h0M712 168h0M728 168h0M744 168h0M64 184h0M80 184h0M96 184h0M112 184h0M128 184h0M144 184h0M160 184h0M176 184h0M192 184h0M208 184h0M224 184h0M240 184h0M256 184h0M272 184h0M288 184h0M304 184h0M320 184h0M336 184h0M352 184h0M368 184h0M384 184h0M400 184h0M416 184h0M432 184h0M448 184h0M464 184h0M480 184h0M496 184h0M512 184h0M528 184h0M544 184h0M560 184h0M576 184h0M592 184h0M608 184h0M624 184h0M640 184h0M656 184h0M672 184h0M688 184h0M704 184h0M720 184h0M56 200h0M72 200h0M88 200h0M104 200h0M120 200h0M136 200h0M152 200h0M168 200h0M184 200h0M200 200h0M216 200h0M232 200h0M248 200h0M264 200h0M280 200h0M296 200h0M312 200h0M328 200h0M344 200h0M360 200h0M376 200h0M392 200h0M408 200h0M424 200h0M440 200h0M456 200h0M472 200h0M488 200h0M504 200h0M520 200h0M536 200h0M552 200h0M568 200h0M584 200h0M600 200h0M616 200h0M632 200h0M648 200h0M664 200h0M680 200h0M696 200h0M64 216h0M80 216h0M96 216h0M112 216h0M128 216h0M144 216h0M160 216h0M176 216h0M192 216h0M208 216h0M224 216h0M240 216h0M256 216h0M272 216h0M288 216h0M304 216h0M320 216h0M336 216h0M352 216h0M368 216h0M384 216h0M400 216h0M416 216h0M432 216h0M448 216h0M464 216h0M480 216h0M496 216h0M512 216h0M528 216h0M544 216h0M560 216h0M576 216h0M592 216h0M608 216h0M624 216h0M640 216h0M656 216h0M56 232h0M72 232h0M88 232h0M104 232h0M120 232h0M136 232h0M152 232h0M168 232h0M184 232h0M200 232h0M216 232h0M232 232h0M248 232h0M264 232h0M280 232h0M296 232h0M312 232h0M328 232h0M344 232h0M360 232h0M376 232h0M392 232h0M408 232h0M424 232h0M440 232h0M456 232h0M472 232h0M488 232h0M504 232h0M520 232h0M536 232h0M552 232h0M568 232h0M584 232h0M600 232h0M616 232h0M632 232h0M64 248h0M80 248h0M96 248h0M112 248h0M128 248h0M144 248h0M160 248h0M176 248h0M192 248h0M208 248h0M224 248h0M240 248h0M256 248h0M272 248h0M288 248h0M304 248h0M320 248h0M336 248h0M352 248h0M368 248h0M384 248h0M400 248h0M416 248h0M432 248h0M448 248h0M464 248h0M480 248h0M496 248h0M512 248h0M528 248h0M544 248h0M560 248h0M576 248h0M592 248h0M608 248h0M624 248h0M56 264h0M72 264h0M88 264h0M104 264h0M120 264h0M136 264h0M152 264h0M168 264h0M184 264h0M200 264h0M216 264h0M232 264h0M248 264h0M264 264h0M280 264h0M296 264h0M312 264h0M328 264h0M344 264h0M360 264h0M376 264h0M392 264h0M408 264h0M424 264h0M440 264h0M456 264h0M472 264h0M488 264h0M504 264h0M520 264h0M536 264h0M552 264h0M568 264h0M584 264h0M600 264h0M48 280h0M64 280h0M80 280h0M96 280h0M112 280h0M128 280h0M144 280h0M160 280h0M176 280h0M192 280h0M208 280h0M224 280h0M240 280h0M256 280h0M272 280h0M288 280h0M304 280h0M320 280h0M336 280h0M352 280h0M368 280h0M384 280h0M400 280h0M416 280h0M432 280h0M448 280h0M464 280h0M480 280h0M496 280h0M512 280h0M528 280h0M544 280h0M560 280h0M576 280h0M592 280h0M56 296h0M72 296h0M88 296h0M104 296h0M120 296h0M136 296h0M152 296h0M168 296h0M184 296h0M200 296h0M216 296h0M232 296h0M248 296h0M264 296h0M280 296h0M296 296h0M312 296h0M328 296h0M344 296h0M360 296h0M376 296h0M392 296h0M408 296h0M424 296h0M440 296h0M456 296h0M472 296h0M488 296h0M504 296h0M520 296h0M536 296h0M552 296h0M568 296h0M48 312h0M64 312h0M80 312h0M96 312h0M112 312h0M128 312h0M144 312h0M160 312h0M176 312h0M192 312h0M208 312h0M224 312h0M240 312h0M256 312h0M272 312h0M288 312h0M304 312h0M320 312h0M336 312h0M352 312h0M368 312h0M384 312h0M400 312h0M416 312h0M432 312h0M448 312h0M464 312h0M480 312h0M496 312h0M512 312h0M528 312h0M544 312h0M560 312h0M40 328h0M56 328h0M72 328h0M88 328h0M104 328h0M120 328h0M136 328h0M152 328h0M168 328h0M184 328h0M200 328h0M216 328h0M232 328h0M248 328h0M264 328h0M280 328h0M296 328h0M312 328h0M328 328h0M344 328h0M360 328h0M376 328h0M392 328h0M408 328h0M424 328h0M440 328h0M456 328h0M472 328h0M488 328h0M504 328h0M520 328h0M536 328h0M552 328h0M32 344h0M48 344h0M64 344h0M80 344h0M96 344h0M112 344h0M128 344h0M144 344h0M160 344h0M176 344h0M192 344h0M208 344h0M224 344h0M240 344h0M256 344h0M272 344h0M288 344h0M304 344h0M320 344h0M336 344h0M352 344h0M368 344h0M384 344h0M400 344h0M416 344h0M432 344h0M448 344h0M464 344h0M480 344h0M496 344h0M512 344h0M528 344h0M544 344h0M24 360h0M40 360h0M56 360h0M72 360h0M88 360h0M104 360h0M120 360h0M136 360h0M152 360h0M168 360h0M184 360h0M200 360h0M216 360h0M232 360h0M248 360h0M264 360h0M280 360h0M296 360h0M312 360h0M328 360h0M344 360h0M360 360h0M376 360h0M392 360h0M408 360h0M424 360h0M440 360h0M456 360h0M472 360h0M488 360h0M504 360h0M520 360h0M536 360h0M552 360h0M16 376h0M32 376h0M48 376h0M64 376h0M80 376h0M96 376h0M112 376h0M128 376h0M144 376h0M160 376h0M176 376h0M192 376h0M208 376h0M224 376h0M240 376h0M256 376h0M272 376h0M288 376h0M304 376h0M320 376h0M336 376h0M352 376h0M368 376h0M384 376h0M400 376h0M416 376h0M432 376h0M448 376h0M464 376h0M480 376h0M496 376h0M512 376h0M528 376h0M544 376h0M560 376h0M24 392h0M40 392h0M56 392h0M72 392h0M88 392h0M104 392h0M120 392h0M136 392h0M152 392h0M168 392h0M184 392h0M200 392h0M216 392h0M232 392h0M248 392h0M264 392h0M280 392h0M296 392h0M312 392h0M328 392h0M344 392h0M360 392h0M376 392h0M392 392h0M408 392h0M424 392h0M440 392h0M456 392h0M472 392h0M488 392h0M504 392h0M520 392h0M536 392h0M552 392h0M568 392h0M16 408h0M32 408h0M48 408h0M64 408h0M80 408h0M96 408h0M112 408h0M128 408h0M144 408h0M160 408h0M176 408h0M192 408h0M208 408h0M224 408h0M240 408h0M256 408h0M272 408h0M288 408h0M304 408h0M320 408h0M336 408h0M352 408h0M368 408h0M384 408h0M400 408h0M416 408h0M432 408h0M448 408h0M464 408h0M480 408h0M496 408h0M512 408h0M528 408h0M544 408h0M560 408h0M576 408h0M24 424h0M56 424h0M72 424h0M88 424h0M104 424h0M120 424h0M136 424h0M152 424h0M168 424h0M184 424h0M200 424h0M216 424h0M232 424h0M248 424h0M264 424h0M280 424h0M296 424h0M312 424h0M328 424h0M344 424h0M360 424h0M376 424h0M392 424h0M408 424h0M424 424h0M440 424h0M456 424h0M472 424h0M488 424h0M504 424h0M520 424h0M536 424h0M552 424h0M48 440h0M64 440h0M80 440h0M96 440h0M112 440h0M128 440h0M144 440h0M160 440h0M176 440h0M192 440h0M208 440h0M224 440h0M240 440h0M256 440h0M272 440h0M288 440h0M304 440h0M320 440h0M336 440h0M352 440h0M368 440h0M384 440h0M400 440h0M416 440h0M432 440h0M448 440h0M464 440h0M480 440h0M496 440h0M512 440h0M528 440h0M544 440h0M56 456h0M72 456h0M88 456h0M104 456h0M120 456h0M136 456h0M152 456h0M168 456h0M184 456h0M200 456h0M216 456h0M232 456h0M248 456h0M264 456h0M280 456h0M296 456h0M312 456h0M328 456h0M344 456h0M360 456h0M376 456h0M392 456h0M408 456h0M424 456h0M440 456h0M456 456h0M472 456h0M488 456h0M504 456h0M520 456h0M536 456h0M48 472h0M64 472h0M80 472h0M96 472h0M112 472h0M128 472h0M144 472h0M160 472h0M176 472h0M192 472h0M208 472h0M224 472h0M240 472h0M256 472h0M272 472h0M288 472h0M304 472h0M320 472h0M336 472h0M352 472h0M368 472h0M384 472h0M400 472h0M416 472h0M432 472h0M448 472h0M464 472h0M480 472h0M496 472h0M512 472h0M528 472h0M56 488h0M72 488h0M88 488h0M104 488h0M120 488h0M136 488h0M152 488h0M168 488h0M184 488h0M200 488h0M216 488h0M232 488h0M248 488h0M264 488h0M280 488h0M296 488h0M312 488h0M328 488h0M344 488h0M360 488h0M376 488h0M392 488h0M408 488h0M424 488h0M440 488h0M456 488h0M472 488h0M488 488h0M504 488h0M520 488h0M48 504h0M64 504h0M80 504h0M96 504h0M112 504h0M128 504h0M144 504h0M160 504h0M176 504h0M192 504h0M208 504h0M224 504h0M240 504h0M256 504h0M272 504h0M288 504h0M304 504h0M320 504h0M336 504h0M352 504h0M368 504h0M384 504h0M400 504h0M416 504h0M432 504h0M448 504h0M464 504h0M480 504h0M56 520h0M72 520h0M88 520h0M104 520h0M120 520h0M136 520h0M152 520h0M168 520h0M184 520h0M200 520h0M216 520h0M232 520h0M248 520h0M264 520h0M280 520h0M296 520h0M312 520h0M328 520h0M344 520h0M360 520h0M376 520h0M392 520h0M408 520h0M424 520h0M440 520h0M456 520h0M472 520h0M48 536h0M64 536h0M80 536h0M96 536h0M176 536h0M192 536h0M208 536h0M224 536h0M240 536h0M256 536h0M272 536h0M288 536h0M304 536h0M320 536h0M336 536h0M352 536h0M368 536h0M384 536h0M400 536h0M416 536h0M432 536h0M448 536h0M200 552h0M216 552h0M232 552h0M248 552h0M264 552h0M280 552h0M296 552h0M312 552h0M328 552h0M344 552h0M360 552h0M376 552h0M392 552h0M408 552h0M424 552h0M440 552h0M208 568h0M224 568h0M240 568h0M256 568h0M272 568h0M288 568h0M216 584h0M232 584h0M248 584h0M264 584h0M224 600h0M240 600h0M256 600h0" fill="none" stroke="#ffffff" stroke-opacity="0.42" stroke-width="3" stroke-linecap="round"></path>
+<path class="ln" data-city="carcaixent" d="M354 271Q460 290 549 373"></path>
+<path class="ln" data-city="estepona" d="M354 271Q270 420 267 583"></path>
+<path class="ln" data-city="figueres" d="M354 271Q560 140 754 127"></path>
+<path class="ln" data-city="san-pedro" d="M354 271Q285 420 277 578"></path>
+<path class="ln" data-city="motril" d="M354 271Q380 420 365 558"></path>
+<path class="ln" data-city="vic" d="M354 271Q550 150 711 154"></path>
+<path class="ln" data-city="blanes" d="M354 271Q570 190 743 174"></path>
+<g class="n n0"><circle cx="354" cy="271" r="7" fill="#ffffff"></circle><text x="338" y="266" text-anchor="end" font-size="19" font-weight="600" fill="#ffffff">Madrid</text></g>
+<a class="city" href="#club/carcaixent" aria-label="Carcaixent"><g class="n n1" data-city="carcaixent"><circle class="ring" cx="549" cy="373" r="6"></circle><circle cx="549" cy="373" r="12" fill="#000" fill-opacity="0"></circle><circle cx="549" cy="373" r="6" fill="#FFD21F"></circle><text x="566" y="380" font-size="19" fill="#ffffff">Carcaixent</text></g></a>
+<a class="city" href="#club/estepona" aria-label="Estepona"><g class="n n2" data-city="estepona"><circle class="ring" cx="267" cy="583" r="6"></circle><circle cx="267" cy="583" r="12" fill="#000" fill-opacity="0"></circle><circle cx="267" cy="583" r="6" fill="#FFD21F"></circle><text x="253" y="589" text-anchor="end" font-size="19" fill="#ffffff">Estepona</text></g></a>
+<a class="city" href="#club/figueres" aria-label="Figueres"><g class="n n3" data-city="figueres"><circle class="ring" cx="754" cy="127" r="6"></circle><circle cx="754" cy="127" r="12" fill="#000" fill-opacity="0"></circle><circle cx="754" cy="127" r="6" fill="#FFD21F"></circle><text x="767" y="107" text-anchor="end" font-size="19" fill="#ffffff">Figueres</text></g></a>
+<a class="city" href="#club/san-pedro" aria-label="San Pedro de Alcántara"><g class="n n2" data-city="san-pedro"><circle class="ring" cx="277" cy="578" r="6"></circle><circle cx="277" cy="578" r="12" fill="#000" fill-opacity="0"></circle><circle cx="277" cy="578" r="6" fill="#FFD21F"></circle><text x="284" y="608" font-size="19" fill="#ffffff">San Pedro de Alcántara</text></g></a>
+<a class="city" href="#club/motril" aria-label="Motril"><g class="n n2" data-city="motril"><circle class="ring" cx="365" cy="558" r="6"></circle><circle cx="365" cy="558" r="12" fill="#000" fill-opacity="0"></circle><circle cx="365" cy="558" r="6" fill="#FFD21F"></circle><text x="381" y="561" font-size="19" fill="#ffffff">Motril</text></g></a>
+<a class="city" href="#club/vic" aria-label="Vic"><g class="n n3" data-city="vic"><circle class="ring" cx="711" cy="154" r="6"></circle><circle cx="711" cy="154" r="12" fill="#000" fill-opacity="0"></circle><circle cx="711" cy="154" r="6" fill="#FFD21F"></circle><text x="697" y="160" text-anchor="end" font-size="19" fill="#ffffff">Vic</text></g></a>
+<a class="city" href="#club/blanes" aria-label="Blanes"><g class="n n3" data-city="blanes"><circle class="ring" cx="743" cy="174" r="6"></circle><circle cx="743" cy="174" r="12" fill="#000" fill-opacity="0"></circle><circle cx="743" cy="174" r="6" fill="#FFD21F"></circle><text x="743" y="204" text-anchor="middle" font-size="19" fill="#ffffff">Blanes</text></g></a>
+</svg>
+</main>
+<footer id="contacto">
+<div>C/ Goya, 15 28001 Madrid</div>
+<a href="mailto:contact@fitrediberica.com">contact@fitrediberica.com</a>
+<a href="legal.html" data-t="privacy">Aviso legal y privacidad</a>
+</footer>
+</div>
+<script>
+(function(){
+var CLUBS=[
+{id:'carcaixent',name:'Carcaixent',region:'Valencia',url:'https://www.fitnesspark.es/club/carcaixent/'},
+{id:'estepona',name:'Estepona',region:'Málaga'},
+{id:'san-pedro',name:'San Pedro de Alcántara',region:'Málaga'},
+{id:'motril',name:'Motril',region:'Granada'},
+{id:'figueres',name:'Figueres',region:'Girona'},
+{id:'vic',name:'Vic',region:'Barcelona'},
+{id:'blanes',name:'Blanes',region:'Girona'}];
+var T={
+es:{navClubs:'Clubes',navContact:'Contacto',h1:'Invertimos en gimnasios en toda España.',lead:'Una sociedad de inversión que respalda clubes de fitness en España, principalmente como socio franquiciado de Fitness Park.',cta:'Contáctanos',clubsTitle:'Nuestros clubes',clubsSub:'Siete territorios en exclusiva de Fitness Park en España.',back:'← Todos los clubes',visit:'Ver el club en fitnesspark.es',soon:'Próximamente',open:'Abierto',privacy:'Aviso legal y privacidad',map:'Mapa de España con líneas desde Madrid hacia los siete clubes'},
+en:{navClubs:'Clubs',navContact:'Contact',h1:'We invest in gym clubs across Spain.',lead:'An investment company backing fitness clubs in Spain, primarily as a Fitness Park franchise partner.',cta:'Get in touch',clubsTitle:'Our clubs',clubsSub:'Seven exclusive Fitness Park territories across Spain.',back:'← All clubs',visit:'Visit the club on fitnesspark.es',soon:'Opening soon',open:'Open',privacy:'Legal notice & privacy',map:'Map of Spain with lines from Madrid to the seven clubs'}};
+var lang=(location.search.indexOf('lang=en')>=0||(!/^es|^ca/i.test(navigator.language||'es')))?'en':'es';
+var $=function(s){return document.querySelector(s)};
+function render(){
+var t=T[lang];document.documentElement.lang=lang;
+document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.getAttribute('data-t')]});
+$('#map-title').textContent=t.map;
+document.querySelectorAll('.lg').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
+$('#club-list').innerHTML=CLUBS.map(function(c){return '<li><a href="#club/'+c.id+'"><span><span class="cn">'+c.name+'</span><span class="cr">'+c.region+'</span></span><span class="st'+(c.url?' open':'')+'">'+(c.url?t.open:t.soon)+'</span></a></li>'}).join('');
+route();}
+function route(){
+var h=location.hash.replace('#',''),m=h.match(/^club\/(.+)$/),c=m&&CLUBS.filter(function(x){return x.id===m[1]})[0];
+var v=c?'club':(h==='clubes'?'clubs':'home');
+['home','clubs','club'].forEach(function(k){$('#v-'+k).hidden=k!==v});
+var map=$('#map');map.classList.toggle('map-club',v==='club');
+document.querySelectorAll('[data-city]').forEach(function(e){e.classList.toggle('sel',!!c&&e.dataset.city===c.id)});
+if(c){var l=$('.ln[data-city="'+c.id+'"]');l.parentNode.appendChild(l.cloneNode());l.remove();
+$('#c-name').textContent=c.name;$('#c-region').textContent=c.region;
+$('#c-visit').hidden=!c.url;if(c.url)$('#c-visit').href=c.url;$('#c-soon').hidden=!!c.url;
+document.title=c.name+' · Fit Red Iberica';}else document.title='Fit Red Iberica';
+if(v!=='home'&&window.innerWidth<700)window.scrollTo(0,0);}
+document.querySelectorAll('.lg').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;render()})});
+window.addEventListener('hashchange',route);render();
+})();
+</script>
+</body>
+</html>
